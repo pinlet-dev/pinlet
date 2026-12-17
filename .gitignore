@@ -1,0 +1,20 @@
+# Build outputs
+target/
+dist/
+*.pdb
+*.rs.bk
+
+# Temporary test media files in repository root
+/*.png
+/*.jpg
+/*.jpeg
+/*.gif
+/*.bmp
+/*.webp
+/*.mp4
+/*.mov
+/*.mkv
+/*.webm
+/*.avi
+/*.wav
+/*.mp3

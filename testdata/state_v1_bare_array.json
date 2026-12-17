@@ -1,0 +1,16 @@
+[
+  {
+    "id": 19,
+    "title": "Legacy reference",
+    "mode": { "kind": "snapshot" },
+    "frame": { "x": -40, "y": -70, "w": 240, "h": 105 },
+    "source_size": { "w": 120, "h": 52 },
+    "opacity": 1.0,
+    "always_on_top": true,
+    "interaction": "Normal",
+    "lock_aspect": true,
+    "refresh": "manual",
+    "visible": true,
+    "created_at_unix_ms": 1796608000019
+  }
+]

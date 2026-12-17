@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Pinlet dashboard reference</title>
+<style>
+  body { margin: 0; background: #f2f4f6; color: #1a3048; font: 17px system-ui; }
+  header { position: fixed; z-index: 2; top: 0; width: 100%; padding: 18px; background: #203c5d; color: white; }
+  main { box-sizing: border-box; height: 100vh; padding: 75px 24px 24px; display: grid; grid-template-columns: 2fr 1fr; gap: 24px; }
+  section { overflow: auto; background: white; border: 2px solid #a8bed0; }
+  h2 { position: sticky; top: 0; margin: 0; background: #c9dfef; padding: 12px; }
+  p { margin: 0; padding: 15px; border-bottom: 1px solid #ced6df; }
+  .toast { position: fixed; bottom: 20px; right: 20px; background: #d47235; color: white; padding: 12px; }
+</style>
+<header>Fixed dashboard header</header>
+<main><section id="rows"><h2>Sticky activity</h2></section><section id="details"><h2>Sticky details</h2></section></main>
+<aside class="toast">Fixed status</aside>
+<script>
+  for (const panel of document.querySelectorAll("section")) {
+    for (let i = 1; i <= 40; i++) {
+      const row = document.createElement("p");
+      row.textContent = `${panel.id} row ${i}`;
+      panel.append(row);
+    }
+  }
+</script>
+</html>

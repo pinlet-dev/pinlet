@@ -1,0 +1,30 @@
+{
+  "defaults": {
+    "name": "theme",
+    "value": "sample-value",
+    "domain": "example.test",
+    "path": "/",
+    "secure": false,
+    "http_only": false,
+    "same_site": "lax",
+    "expires": null
+  },
+  "vectors": [
+    { "name": "host only exact", "url": "https://example.test/", "policy": "non_http_only", "patch": {}, "accepted": true },
+    { "name": "host only excludes subdomain", "url": "https://sub.example.test/", "policy": "all", "patch": {}, "accepted": false },
+    { "name": "domain admits subdomain", "url": "https://sub.example.test/", "policy": "all", "patch": { "domain": ".example.test" }, "accepted": true },
+    { "name": "domain requires dot boundary", "url": "https://notexample.test/", "policy": "all", "patch": { "domain": ".example.test" }, "accepted": false },
+    { "name": "single label inadmissible", "url": "https://example.com/", "policy": "all", "patch": { "domain": ".com" }, "accepted": false },
+    { "name": "case insensitive domain", "url": "https://example.test/", "policy": "all", "patch": { "domain": "EXAMPLE.Test" }, "accepted": true },
+    { "name": "secure transport required", "url": "http://example.test/", "policy": "non_http_only", "patch": { "secure": true }, "accepted": false },
+    { "name": "secure prefix needs flag", "url": "https://example.test/", "policy": "all", "patch": { "name": "__Secure-choice" }, "accepted": false },
+    { "name": "host prefix exact secure root", "url": "https://example.test/", "policy": "all", "patch": { "name": "__Host-choice", "secure": true }, "accepted": true },
+    { "name": "host prefix excludes domain attribute", "url": "https://example.test/", "policy": "all", "patch": { "name": "__Host-choice", "secure": true, "domain": ".example.test" }, "accepted": false },
+    { "name": "host prefix excludes subpath", "url": "https://example.test/", "policy": "all", "patch": { "name": "__Host-choice", "secure": true, "path": "/part" }, "accepted": false },
+    { "name": "HttpOnly excluded by default", "url": "https://example.test/", "policy": "non_http_only", "patch": { "http_only": true }, "accepted": false },
+    { "name": "HttpOnly allowed under all", "url": "https://example.test/", "policy": "all", "patch": { "http_only": true }, "accepted": true },
+    { "name": "off excludes every cookie", "url": "https://example.test/", "policy": "off", "patch": {}, "accepted": false },
+    { "name": "control character rejected", "url": "https://example.test/", "policy": "all", "patch": { "value": "one\nline" }, "accepted": false },
+    { "name": "semicolon rejected", "url": "https://example.test/", "policy": "all", "patch": { "value": "one;two" }, "accepted": false }
+  ]
+}

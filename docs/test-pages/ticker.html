@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Pinlet ticker reference</title>
+<style>
+  body { margin: 0; background: #112720; color: #ebfff4; font: 20px system-ui; }
+  main { padding: 20px; }
+  output { display: block; margin: 12px 0; font-variant-numeric: tabular-nums; }
+  canvas { background: #193b31; border: 1px solid #4e8774; max-width: 100%; }
+</style>
+<main>
+  <h1>Live ticker</h1>
+  <output id="clock"></output>
+  <canvas width="560" height="180"></canvas>
+</main>
+<script>
+  const ctx = document.querySelector("canvas").getContext("2d");
+  const started = performance.now();
+  let ticks = 0;
+  function draw() {
+    const elapsed = ((performance.now() - started) / 1000).toFixed(1);
+    const label = `${new Date().toLocaleTimeString()} · tick ${++ticks} · ${elapsed} s`;
+    document.querySelector("#clock").textContent = label;
+    if (ticks % 10 === 0) document.title = label;
+    ctx.clearRect(0, 0, 560, 180);
+    for (let x = 0; x < 560; x += 14) {
+      const y = 90 + Math.sin((x + ticks * 2) / 42) * 46 + Math.cos(x / 29) * 12;
+      ctx.fillStyle = x % 28 ? "#67e6ad" : "#ffad83";
+      ctx.fillRect(x + 6, y - 17, 1, 36);
+      ctx.fillRect(x + 2, y - 10, 9, 20);
+    }
+  }
+  draw();
+  setInterval(draw, 100);
+</script>
+</html>

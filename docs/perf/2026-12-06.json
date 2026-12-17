@@ -1,0 +1,1293 @@
+{
+  "SchemaVersion": 1,
+  "MeasuredAtUtc": "2026-12-07T02:02:29.6462889Z",
+  "WindowsBuild": 26300,
+  "PrimaryWidth": 2560,
+  "PrimaryHeight": 1600,
+  "MonitorCount": 1,
+  "ExecutableBytes": 1551872,
+  "ExecutableSha256": "0F2C70EAD38C5A607839AA3A85DAFC45460E533A7DE486A72AADB4D6D5A21A9E",
+  "IsolatedProbe": true,
+  "SettleSeconds": 10,
+  "IntervalMilliseconds": 500,
+  "LiveCrop": {
+    "Width": 800,
+    "Height": 500,
+    "Fps": 10,
+    "FixtureChangesPerSecond": 4
+  },
+  "Scenarios": {
+    "Idle": {
+      "PeakPrivateWorkingSet": 1753088.0,
+      "PeakThreads": 4.0,
+      "CpuDeltaMilliseconds": 0.0,
+      "Samples": [
+        {
+          "ElapsedMilliseconds": 1,
+          "PrivateWorkingSet": 1753088,
+          "WorkingSet": 14544896,
+          "PrivateBytes": 2400256,
+          "Threads": 4,
+          "Handles": 186,
+          "UserObjects": 6,
+          "GdiObjects": 7,
+          "TotalCpuMilliseconds": 31.25,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 557,
+          "PrivateWorkingSet": 1753088,
+          "WorkingSet": 14544896,
+          "PrivateBytes": 2400256,
+          "Threads": 4,
+          "Handles": 186,
+          "UserObjects": 6,
+          "GdiObjects": 7,
+          "TotalCpuMilliseconds": 31.25,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 1067,
+          "PrivateWorkingSet": 1753088,
+          "WorkingSet": 14544896,
+          "PrivateBytes": 2400256,
+          "Threads": 4,
+          "Handles": 186,
+          "UserObjects": 6,
+          "GdiObjects": 7,
+          "TotalCpuMilliseconds": 31.25,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 1575,
+          "PrivateWorkingSet": 1753088,
+          "WorkingSet": 14544896,
+          "PrivateBytes": 2400256,
+          "Threads": 4,
+          "Handles": 186,
+          "UserObjects": 6,
+          "GdiObjects": 7,
+          "TotalCpuMilliseconds": 31.25,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 2094,
+          "PrivateWorkingSet": 1753088,
+          "WorkingSet": 14544896,
+          "PrivateBytes": 2400256,
+          "Threads": 4,
+          "Handles": 186,
+          "UserObjects": 6,
+          "GdiObjects": 7,
+          "TotalCpuMilliseconds": 31.25,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 2616,
+          "PrivateWorkingSet": 1753088,
+          "WorkingSet": 14544896,
+          "PrivateBytes": 2400256,
+          "Threads": 4,
+          "Handles": 186,
+          "UserObjects": 6,
+          "GdiObjects": 7,
+          "TotalCpuMilliseconds": 31.25,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 3127,
+          "PrivateWorkingSet": 1753088,
+          "WorkingSet": 14544896,
+          "PrivateBytes": 2400256,
+          "Threads": 4,
+          "Handles": 186,
+          "UserObjects": 6,
+          "GdiObjects": 7,
+          "TotalCpuMilliseconds": 31.25,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 3637,
+          "PrivateWorkingSet": 1753088,
+          "WorkingSet": 14544896,
+          "PrivateBytes": 2400256,
+          "Threads": 4,
+          "Handles": 186,
+          "UserObjects": 6,
+          "GdiObjects": 7,
+          "TotalCpuMilliseconds": 31.25,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        }
+      ],
+      "Dpi": 144
+    },
+    "OneLiveRegion": {
+      "PeakPrivateWorkingSet": 16175104.0,
+      "PeakThreads": 74.0,
+      "CpuDeltaMilliseconds": 93.75,
+      "Samples": [
+        {
+          "ElapsedMilliseconds": 0,
+          "PrivateWorkingSet": 15998976,
+          "WorkingSet": 50810880,
+          "PrivateBytes": 61603840,
+          "Threads": 74,
+          "Handles": 559,
+          "UserObjects": 11,
+          "GdiObjects": 7,
+          "TotalCpuMilliseconds": 515.625,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 523,
+          "PrivateWorkingSet": 16142336,
+          "WorkingSet": 50954240,
+          "PrivateBytes": 61734912,
+          "Threads": 74,
+          "Handles": 559,
+          "UserObjects": 11,
+          "GdiObjects": 7,
+          "TotalCpuMilliseconds": 531.25,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 1030,
+          "PrivateWorkingSet": 16146432,
+          "WorkingSet": 50958336,
+          "PrivateBytes": 61734912,
+          "Threads": 74,
+          "Handles": 559,
+          "UserObjects": 11,
+          "GdiObjects": 7,
+          "TotalCpuMilliseconds": 531.25,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 1538,
+          "PrivateWorkingSet": 16158720,
+          "WorkingSet": 50970624,
+          "PrivateBytes": 61771776,
+          "Threads": 74,
+          "Handles": 559,
+          "UserObjects": 11,
+          "GdiObjects": 7,
+          "TotalCpuMilliseconds": 531.25,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 2048,
+          "PrivateWorkingSet": 16162816,
+          "WorkingSet": 50974720,
+          "PrivateBytes": 61771776,
+          "Threads": 74,
+          "Handles": 559,
+          "UserObjects": 11,
+          "GdiObjects": 7,
+          "TotalCpuMilliseconds": 578.125,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 2559,
+          "PrivateWorkingSet": 16166912,
+          "WorkingSet": 50978816,
+          "PrivateBytes": 61771776,
+          "Threads": 74,
+          "Handles": 559,
+          "UserObjects": 11,
+          "GdiObjects": 7,
+          "TotalCpuMilliseconds": 578.125,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 3071,
+          "PrivateWorkingSet": 16171008,
+          "WorkingSet": 50982912,
+          "PrivateBytes": 61771776,
+          "Threads": 74,
+          "Handles": 559,
+          "UserObjects": 11,
+          "GdiObjects": 7,
+          "TotalCpuMilliseconds": 578.125,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 3581,
+          "PrivateWorkingSet": 16175104,
+          "WorkingSet": 50987008,
+          "PrivateBytes": 61771776,
+          "Threads": 74,
+          "Handles": 559,
+          "UserObjects": 11,
+          "GdiObjects": 7,
+          "TotalCpuMilliseconds": 609.375,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        }
+      ],
+      "Dpi": 144,
+      "BackendEvidence": "Auto with no GDI diagnostic",
+      "MeasuredAtUtc": "2026-12-07T02:05:47.7759028Z"
+    },
+    "ThreeLiveRegions": {
+      "PeakPrivateWorkingSet": 19218432.0,
+      "PeakThreads": 75.0,
+      "CpuDeltaMilliseconds": 343.75,
+      "Samples": [
+        {
+          "ElapsedMilliseconds": 0,
+          "PrivateWorkingSet": 18984960,
+          "WorkingSet": 55955456,
+          "PrivateBytes": 69009408,
+          "Threads": 75,
+          "Handles": 581,
+          "UserObjects": 22,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 1109.375,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 514,
+          "PrivateWorkingSet": 19013632,
+          "WorkingSet": 55984128,
+          "PrivateBytes": 69009408,
+          "Threads": 75,
+          "Handles": 580,
+          "UserObjects": 22,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 1140.625,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 1036,
+          "PrivateWorkingSet": 19058688,
+          "WorkingSet": 56029184,
+          "PrivateBytes": 69083136,
+          "Threads": 75,
+          "Handles": 580,
+          "UserObjects": 22,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 1234.375,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 1546,
+          "PrivateWorkingSet": 19070976,
+          "WorkingSet": 56041472,
+          "PrivateBytes": 69066752,
+          "Threads": 74,
+          "Handles": 578,
+          "UserObjects": 22,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 1281.25,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 2059,
+          "PrivateWorkingSet": 19111936,
+          "WorkingSet": 56082432,
+          "PrivateBytes": 69103616,
+          "Threads": 74,
+          "Handles": 578,
+          "UserObjects": 22,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 1281.25,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 2575,
+          "PrivateWorkingSet": 19148800,
+          "WorkingSet": 56119296,
+          "PrivateBytes": 69140480,
+          "Threads": 74,
+          "Handles": 578,
+          "UserObjects": 22,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 1359.375,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 3089,
+          "PrivateWorkingSet": 19177472,
+          "WorkingSet": 56147968,
+          "PrivateBytes": 69177344,
+          "Threads": 74,
+          "Handles": 578,
+          "UserObjects": 22,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 1359.375,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 3607,
+          "PrivateWorkingSet": 19218432,
+          "WorkingSet": 56188928,
+          "PrivateBytes": 69214208,
+          "Threads": 74,
+          "Handles": 578,
+          "UserObjects": 22,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 1453.125,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        }
+      ],
+      "Dpi": 144,
+      "BackendEvidence": "Auto with no GDI diagnostic"
+    },
+    "ThreeLiveWindows": {
+      "PeakPrivateWorkingSet": 19095552.0,
+      "PeakThreads": 79.0,
+      "CpuDeltaMilliseconds": 31.25,
+      "Samples": [
+        {
+          "ElapsedMilliseconds": 0,
+          "PrivateWorkingSet": 18886656,
+          "WorkingSet": 64020480,
+          "PrivateBytes": 69398528,
+          "Threads": 79,
+          "Handles": 674,
+          "UserObjects": 26,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 421.875,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 511,
+          "PrivateWorkingSet": 18894848,
+          "WorkingSet": 64028672,
+          "PrivateBytes": 69398528,
+          "Threads": 79,
+          "Handles": 674,
+          "UserObjects": 26,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 421.875,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 1023,
+          "PrivateWorkingSet": 18907136,
+          "WorkingSet": 64040960,
+          "PrivateBytes": 69398528,
+          "Threads": 79,
+          "Handles": 674,
+          "UserObjects": 26,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 437.5,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 1534,
+          "PrivateWorkingSet": 18927616,
+          "WorkingSet": 64061440,
+          "PrivateBytes": 69435392,
+          "Threads": 79,
+          "Handles": 674,
+          "UserObjects": 26,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 437.5,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 2049,
+          "PrivateWorkingSet": 18935808,
+          "WorkingSet": 64069632,
+          "PrivateBytes": 69435392,
+          "Threads": 79,
+          "Handles": 674,
+          "UserObjects": 26,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 437.5,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 2571,
+          "PrivateWorkingSet": 18944000,
+          "WorkingSet": 64077824,
+          "PrivateBytes": 69435392,
+          "Threads": 79,
+          "Handles": 674,
+          "UserObjects": 26,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 437.5,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 3081,
+          "PrivateWorkingSet": 18956288,
+          "WorkingSet": 64090112,
+          "PrivateBytes": 69472256,
+          "Threads": 79,
+          "Handles": 674,
+          "UserObjects": 26,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 453.125,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 3590,
+          "PrivateWorkingSet": 19095552,
+          "WorkingSet": 64229376,
+          "PrivateBytes": 69603328,
+          "Threads": 79,
+          "Handles": 674,
+          "UserObjects": 26,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 453.125,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        }
+      ],
+      "Dpi": 144,
+      "BackendEvidence": "Three widgets followed their individual WGC sources closing"
+    },
+    "Settings": {
+      "Before": {
+        "PeakPrivateWorkingSet": 1748992.0,
+        "PeakThreads": 4.0,
+        "CpuDeltaMilliseconds": 0.0,
+        "Samples": [
+          {
+            "ElapsedMilliseconds": 1,
+            "PrivateWorkingSet": 1748992,
+            "WorkingSet": 14532608,
+            "PrivateBytes": 2396160,
+            "Threads": 4,
+            "Handles": 186,
+            "UserObjects": 6,
+            "GdiObjects": 7,
+            "TotalCpuMilliseconds": 15.625,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          },
+          {
+            "ElapsedMilliseconds": 535,
+            "PrivateWorkingSet": 1748992,
+            "WorkingSet": 14532608,
+            "PrivateBytes": 2396160,
+            "Threads": 4,
+            "Handles": 186,
+            "UserObjects": 6,
+            "GdiObjects": 7,
+            "TotalCpuMilliseconds": 15.625,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          },
+          {
+            "ElapsedMilliseconds": 1056,
+            "PrivateWorkingSet": 1748992,
+            "WorkingSet": 14532608,
+            "PrivateBytes": 2396160,
+            "Threads": 4,
+            "Handles": 186,
+            "UserObjects": 6,
+            "GdiObjects": 7,
+            "TotalCpuMilliseconds": 15.625,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          },
+          {
+            "ElapsedMilliseconds": 1576,
+            "PrivateWorkingSet": 1748992,
+            "WorkingSet": 14532608,
+            "PrivateBytes": 2396160,
+            "Threads": 4,
+            "Handles": 186,
+            "UserObjects": 6,
+            "GdiObjects": 7,
+            "TotalCpuMilliseconds": 15.625,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          },
+          {
+            "ElapsedMilliseconds": 2084,
+            "PrivateWorkingSet": 1748992,
+            "WorkingSet": 14532608,
+            "PrivateBytes": 2396160,
+            "Threads": 4,
+            "Handles": 186,
+            "UserObjects": 6,
+            "GdiObjects": 7,
+            "TotalCpuMilliseconds": 15.625,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          },
+          {
+            "ElapsedMilliseconds": 2591,
+            "PrivateWorkingSet": 1748992,
+            "WorkingSet": 14532608,
+            "PrivateBytes": 2396160,
+            "Threads": 4,
+            "Handles": 186,
+            "UserObjects": 6,
+            "GdiObjects": 7,
+            "TotalCpuMilliseconds": 15.625,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          },
+          {
+            "ElapsedMilliseconds": 3100,
+            "PrivateWorkingSet": 1748992,
+            "WorkingSet": 14532608,
+            "PrivateBytes": 2396160,
+            "Threads": 4,
+            "Handles": 186,
+            "UserObjects": 6,
+            "GdiObjects": 7,
+            "TotalCpuMilliseconds": 15.625,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          },
+          {
+            "ElapsedMilliseconds": 3608,
+            "PrivateWorkingSet": 1748992,
+            "WorkingSet": 14532608,
+            "PrivateBytes": 2396160,
+            "Threads": 4,
+            "Handles": 186,
+            "UserObjects": 6,
+            "GdiObjects": 7,
+            "TotalCpuMilliseconds": 15.625,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          }
+        ],
+        "Dpi": 144
+      },
+      "Open": {
+        "PeakPrivateWorkingSet": 17518592.0,
+        "PeakThreads": 71.0,
+        "CpuDeltaMilliseconds": 0.0,
+        "Samples": [
+          {
+            "ElapsedMilliseconds": 0,
+            "PrivateWorkingSet": 17260544,
+            "WorkingSet": 54349824,
+            "PrivateBytes": 68587520,
+            "Threads": 71,
+            "Handles": 551,
+            "UserObjects": 22,
+            "GdiObjects": 10,
+            "TotalCpuMilliseconds": 250.0,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          },
+          {
+            "ElapsedMilliseconds": 137,
+            "PrivateWorkingSet": 17518592,
+            "WorkingSet": 54595584,
+            "PrivateBytes": 68587520,
+            "Threads": 71,
+            "Handles": 551,
+            "UserObjects": 22,
+            "GdiObjects": 10,
+            "TotalCpuMilliseconds": 250.0,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          },
+          {
+            "ElapsedMilliseconds": 276,
+            "PrivateWorkingSet": 17518592,
+            "WorkingSet": 54595584,
+            "PrivateBytes": 68587520,
+            "Threads": 71,
+            "Handles": 551,
+            "UserObjects": 22,
+            "GdiObjects": 10,
+            "TotalCpuMilliseconds": 250.0,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          },
+          {
+            "ElapsedMilliseconds": 416,
+            "PrivateWorkingSet": 17518592,
+            "WorkingSet": 54599680,
+            "PrivateBytes": 68587520,
+            "Threads": 71,
+            "Handles": 551,
+            "UserObjects": 21,
+            "GdiObjects": 10,
+            "TotalCpuMilliseconds": 250.0,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          },
+          {
+            "ElapsedMilliseconds": 555,
+            "PrivateWorkingSet": 17518592,
+            "WorkingSet": 54599680,
+            "PrivateBytes": 68587520,
+            "Threads": 71,
+            "Handles": 551,
+            "UserObjects": 21,
+            "GdiObjects": 10,
+            "TotalCpuMilliseconds": 250.0,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          },
+          {
+            "ElapsedMilliseconds": 692,
+            "PrivateWorkingSet": 17518592,
+            "WorkingSet": 54599680,
+            "PrivateBytes": 68587520,
+            "Threads": 71,
+            "Handles": 551,
+            "UserObjects": 21,
+            "GdiObjects": 10,
+            "TotalCpuMilliseconds": 250.0,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          },
+          {
+            "ElapsedMilliseconds": 829,
+            "PrivateWorkingSet": 17518592,
+            "WorkingSet": 54599680,
+            "PrivateBytes": 68587520,
+            "Threads": 71,
+            "Handles": 551,
+            "UserObjects": 21,
+            "GdiObjects": 10,
+            "TotalCpuMilliseconds": 250.0,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          },
+          {
+            "ElapsedMilliseconds": 967,
+            "PrivateWorkingSet": 17518592,
+            "WorkingSet": 54599680,
+            "PrivateBytes": 68587520,
+            "Threads": 71,
+            "Handles": 551,
+            "UserObjects": 21,
+            "GdiObjects": 10,
+            "TotalCpuMilliseconds": 250.0,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          }
+        ]
+      },
+      "AfterClose": {
+        "PeakPrivateWorkingSet": 851968.0,
+        "PeakThreads": 6.0,
+        "CpuDeltaMilliseconds": 0.0,
+        "Samples": [
+          {
+            "ElapsedMilliseconds": 0,
+            "PrivateWorkingSet": 851968,
+            "WorkingSet": 2273280,
+            "PrivateBytes": 10797056,
+            "Threads": 6,
+            "Handles": 273,
+            "UserObjects": 15,
+            "GdiObjects": 10,
+            "TotalCpuMilliseconds": 250.0,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          },
+          {
+            "ElapsedMilliseconds": 510,
+            "PrivateWorkingSet": 851968,
+            "WorkingSet": 2273280,
+            "PrivateBytes": 10797056,
+            "Threads": 6,
+            "Handles": 273,
+            "UserObjects": 15,
+            "GdiObjects": 10,
+            "TotalCpuMilliseconds": 250.0,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          },
+          {
+            "ElapsedMilliseconds": 1021,
+            "PrivateWorkingSet": 851968,
+            "WorkingSet": 2273280,
+            "PrivateBytes": 10797056,
+            "Threads": 6,
+            "Handles": 273,
+            "UserObjects": 15,
+            "GdiObjects": 10,
+            "TotalCpuMilliseconds": 250.0,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          },
+          {
+            "ElapsedMilliseconds": 1529,
+            "PrivateWorkingSet": 851968,
+            "WorkingSet": 2273280,
+            "PrivateBytes": 10797056,
+            "Threads": 6,
+            "Handles": 273,
+            "UserObjects": 15,
+            "GdiObjects": 10,
+            "TotalCpuMilliseconds": 250.0,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          },
+          {
+            "ElapsedMilliseconds": 2050,
+            "PrivateWorkingSet": 851968,
+            "WorkingSet": 2273280,
+            "PrivateBytes": 10797056,
+            "Threads": 6,
+            "Handles": 273,
+            "UserObjects": 15,
+            "GdiObjects": 10,
+            "TotalCpuMilliseconds": 250.0,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          },
+          {
+            "ElapsedMilliseconds": 2561,
+            "PrivateWorkingSet": 851968,
+            "WorkingSet": 2273280,
+            "PrivateBytes": 10797056,
+            "Threads": 6,
+            "Handles": 273,
+            "UserObjects": 15,
+            "GdiObjects": 10,
+            "TotalCpuMilliseconds": 250.0,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          },
+          {
+            "ElapsedMilliseconds": 3070,
+            "PrivateWorkingSet": 851968,
+            "WorkingSet": 2273280,
+            "PrivateBytes": 10797056,
+            "Threads": 6,
+            "Handles": 273,
+            "UserObjects": 15,
+            "GdiObjects": 10,
+            "TotalCpuMilliseconds": 250.0,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          },
+          {
+            "ElapsedMilliseconds": 3589,
+            "PrivateWorkingSet": 851968,
+            "WorkingSet": 2273280,
+            "PrivateBytes": 10797056,
+            "Threads": 6,
+            "Handles": 273,
+            "UserObjects": 15,
+            "GdiObjects": 10,
+            "TotalCpuMilliseconds": 250.0,
+            "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+          }
+        ]
+      }
+    },
+    "Splash": {
+      "PeakPrivateWorkingSet": 18792448.0,
+      "PeakThreads": 73.0,
+      "CpuDeltaMilliseconds": 140.625,
+      "Samples": [
+        {
+          "ElapsedMilliseconds": 0,
+          "PrivateWorkingSet": 15605760,
+          "WorkingSet": 51331072,
+          "PrivateBytes": 61390848,
+          "Threads": 72,
+          "Handles": 553,
+          "UserObjects": 22,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 171.875,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 90,
+          "PrivateWorkingSet": 15745024,
+          "WorkingSet": 51470336,
+          "PrivateBytes": 61546496,
+          "Threads": 73,
+          "Handles": 558,
+          "UserObjects": 23,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 171.875,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 182,
+          "PrivateWorkingSet": 15863808,
+          "WorkingSet": 51593216,
+          "PrivateBytes": 61710336,
+          "Threads": 73,
+          "Handles": 558,
+          "UserObjects": 23,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 171.875,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 274,
+          "PrivateWorkingSet": 15876096,
+          "WorkingSet": 51605504,
+          "PrivateBytes": 61710336,
+          "Threads": 73,
+          "Handles": 558,
+          "UserObjects": 23,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 171.875,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 367,
+          "PrivateWorkingSet": 16117760,
+          "WorkingSet": 51859456,
+          "PrivateBytes": 61952000,
+          "Threads": 73,
+          "Handles": 558,
+          "UserObjects": 22,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 187.5,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 459,
+          "PrivateWorkingSet": 16117760,
+          "WorkingSet": 51859456,
+          "PrivateBytes": 61952000,
+          "Threads": 73,
+          "Handles": 558,
+          "UserObjects": 22,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 187.5,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 553,
+          "PrivateWorkingSet": 16121856,
+          "WorkingSet": 51863552,
+          "PrivateBytes": 61956096,
+          "Threads": 73,
+          "Handles": 558,
+          "UserObjects": 22,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 187.5,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 643,
+          "PrivateWorkingSet": 17289216,
+          "WorkingSet": 53338112,
+          "PrivateBytes": 63619072,
+          "Threads": 73,
+          "Handles": 558,
+          "UserObjects": 22,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 187.5,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 736,
+          "PrivateWorkingSet": 17289216,
+          "WorkingSet": 53338112,
+          "PrivateBytes": 63619072,
+          "Threads": 73,
+          "Handles": 558,
+          "UserObjects": 22,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 218.75,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 828,
+          "PrivateWorkingSet": 18468864,
+          "WorkingSet": 55484416,
+          "PrivateBytes": 65343488,
+          "Threads": 72,
+          "Handles": 556,
+          "UserObjects": 21,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 250.0,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 919,
+          "PrivateWorkingSet": 18771968,
+          "WorkingSet": 55787520,
+          "PrivateBytes": 65515520,
+          "Threads": 72,
+          "Handles": 556,
+          "UserObjects": 21,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 265.625,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 1012,
+          "PrivateWorkingSet": 18771968,
+          "WorkingSet": 55787520,
+          "PrivateBytes": 65515520,
+          "Threads": 72,
+          "Handles": 556,
+          "UserObjects": 21,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 281.25,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 1103,
+          "PrivateWorkingSet": 18771968,
+          "WorkingSet": 55791616,
+          "PrivateBytes": 65679360,
+          "Threads": 72,
+          "Handles": 558,
+          "UserObjects": 21,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 281.25,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 1196,
+          "PrivateWorkingSet": 18771968,
+          "WorkingSet": 55791616,
+          "PrivateBytes": 65679360,
+          "Threads": 72,
+          "Handles": 556,
+          "UserObjects": 21,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 312.5,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        },
+        {
+          "ElapsedMilliseconds": 1289,
+          "PrivateWorkingSet": 18792448,
+          "WorkingSet": 55885824,
+          "PrivateBytes": 61075456,
+          "Threads": 37,
+          "Handles": 442,
+          "UserObjects": 18,
+          "GdiObjects": 10,
+          "TotalCpuMilliseconds": 312.5,
+          "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+        }
+      ]
+    }
+  },
+  "RepeatLiveMeasuredAtUtc": "2026-12-07T02:05:47.7759028Z",
+  "SettingsAndSplashMeasuredAtUtc": "2026-12-07T02:08:46.1787096Z",
+  "SettingsWarmIdle": {
+    "SettledSecondsAfterClose": 40,
+    "MeasuredAtUtc": "2026-12-07T02:13:08.8828967Z",
+    "PeakPrivateWorkingSet": 1323008.0,
+    "PeakThreads": 6.0,
+    "CpuDeltaMilliseconds": 0.0,
+    "Samples": [
+      {
+        "ElapsedMilliseconds": 0,
+        "PrivateWorkingSet": 1323008,
+        "WorkingSet": 2990080,
+        "PrivateBytes": 10596352,
+        "Threads": 6,
+        "Handles": 271,
+        "UserObjects": 15,
+        "GdiObjects": 10,
+        "TotalCpuMilliseconds": 265.625,
+        "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+      },
+      {
+        "ElapsedMilliseconds": 522,
+        "PrivateWorkingSet": 1323008,
+        "WorkingSet": 2990080,
+        "PrivateBytes": 10596352,
+        "Threads": 6,
+        "Handles": 271,
+        "UserObjects": 15,
+        "GdiObjects": 10,
+        "TotalCpuMilliseconds": 265.625,
+        "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+      },
+      {
+        "ElapsedMilliseconds": 1029,
+        "PrivateWorkingSet": 1323008,
+        "WorkingSet": 2990080,
+        "PrivateBytes": 10596352,
+        "Threads": 6,
+        "Handles": 271,
+        "UserObjects": 15,
+        "GdiObjects": 10,
+        "TotalCpuMilliseconds": 265.625,
+        "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+      },
+      {
+        "ElapsedMilliseconds": 1552,
+        "PrivateWorkingSet": 1323008,
+        "WorkingSet": 2990080,
+        "PrivateBytes": 10596352,
+        "Threads": 6,
+        "Handles": 271,
+        "UserObjects": 15,
+        "GdiObjects": 10,
+        "TotalCpuMilliseconds": 265.625,
+        "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+      },
+      {
+        "ElapsedMilliseconds": 2073,
+        "PrivateWorkingSet": 1323008,
+        "WorkingSet": 2990080,
+        "PrivateBytes": 10596352,
+        "Threads": 6,
+        "Handles": 271,
+        "UserObjects": 15,
+        "GdiObjects": 10,
+        "TotalCpuMilliseconds": 265.625,
+        "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+      },
+      {
+        "ElapsedMilliseconds": 2583,
+        "PrivateWorkingSet": 1323008,
+        "WorkingSet": 2990080,
+        "PrivateBytes": 10596352,
+        "Threads": 6,
+        "Handles": 271,
+        "UserObjects": 15,
+        "GdiObjects": 10,
+        "TotalCpuMilliseconds": 265.625,
+        "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+      },
+      {
+        "ElapsedMilliseconds": 3103,
+        "PrivateWorkingSet": 1323008,
+        "WorkingSet": 2990080,
+        "PrivateBytes": 10596352,
+        "Threads": 6,
+        "Handles": 271,
+        "UserObjects": 15,
+        "GdiObjects": 10,
+        "TotalCpuMilliseconds": 265.625,
+        "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+      },
+      {
+        "ElapsedMilliseconds": 3625,
+        "PrivateWorkingSet": 1323008,
+        "WorkingSet": 2990080,
+        "PrivateBytes": 10596352,
+        "Threads": 6,
+        "Handles": 271,
+        "UserObjects": 15,
+        "GdiObjects": 10,
+        "TotalCpuMilliseconds": 265.625,
+        "Source": "PROCESS_MEMORY_COUNTERS_EX2"
+      }
+    ],
+    "AdditionalThreadsInSeparateProbe": [
+      {
+        "StartModule": "CRYPT32.dll",
+        "State": "Wait"
+      },
+      {
+        "StartModule": "ntdll.dll",
+        "State": "Wait"
+      }
+    ]
+  },
+  "MeasurementDate": "2026-12-06",
+  "Release": {
+    "Target": "x86_64-pc-windows-msvc",
+    "Bytes": 1551872,
+    "Sha256": "48995501D829E2D3D7A2DE629245CFBC6628E8CAFD678BE3445B48D51A65E074",
+    "BaselineBytes": 1549312,
+    "BaselineCodeSectionBytes": 1214464,
+    "CodeSectionBytes": 1217024,
+    "RustProfile": {
+      "OptLevel": "s",
+      "Lto": "fat",
+      "CodegenUnits": 1,
+      "Strip": "symbols"
+    }
+  },
+  "BudgetChecks": {
+    "ReleaseExe": {
+      "Measured": 1551872,
+      "Limit": 3500000,
+      "Units": "bytes",
+      "Pass": true
+    },
+    "IdlePrivateWorkingSet": {
+      "Measured": 1753088.0,
+      "Limit": 12582912,
+      "Units": "bytes",
+      "Pass": true
+    },
+    "IdleThreads": {
+      "Measured": 4.0,
+      "Limit": 4,
+      "Units": "threads",
+      "Pass": true
+    },
+    "IdleCpuDelta": {
+      "Measured": 0.0,
+      "Limit": 0,
+      "Units": "milliseconds during the sample window",
+      "Pass": true
+    },
+    "OneLiveRegion": {
+      "Measured": 16175104.0,
+      "Limit": 47185920,
+      "Units": "bytes",
+      "Pass": true
+    },
+    "ThreeLiveRegions": {
+      "Measured": 19218432.0,
+      "Limit": 68157440,
+      "Units": "bytes",
+      "Pass": true
+    },
+    "ThreeLiveWindows": {
+      "Measured": 19095552.0,
+      "Limit": 73400320,
+      "Units": "bytes",
+      "Pass": true
+    },
+    "SettingsOpenIncrease": {
+      "Measured": 15769600.0,
+      "Limit": 26214400,
+      "Units": "bytes above same-process baseline",
+      "Pass": true
+    },
+    "SettingsAfterCloseIncrease": {
+      "Measured": -897024.0,
+      "Limit": 3145728,
+      "Units": "bytes above same-process baseline",
+      "Pass": true
+    },
+    "SplashIncrease": {
+      "Measured": 17039360.0,
+      "Limit": 26214400,
+      "Units": "bytes above cold idle",
+      "Pass": true
+    },
+    "WarmIdleThreadsAfterSettings": {
+      "Measured": 6.0,
+      "Limit": 4,
+      "Units": "threads after 40 seconds",
+      "Pass": false
+    }
+  },
+  "IdleThreadDiagnosis": [
+    {
+      "Configuration": "Eager WGC access with startup STA",
+      "PeakThreads": 8.0,
+      "PeakPrivateWorkingSet": 2191360.0,
+      "CpuDeltaMilliseconds": 0.0
+    },
+    {
+      "Configuration": "Startup STA with WGC request skipped",
+      "PeakThreads": 4.0,
+      "PeakPrivateWorkingSet": 1736704.0,
+      "CpuDeltaMilliseconds": 0.0
+    },
+    {
+      "Configuration": "Neither startup STA nor WGC request",
+      "PeakThreads": 4.0,
+      "PeakPrivateWorkingSet": 1708032.0,
+      "CpuDeltaMilliseconds": 0.0
+    },
+    {
+      "Configuration": "Eager WGC request without support query",
+      "PeakThreads": 8.0,
+      "PeakPrivateWorkingSet": 2170880.0,
+      "CpuDeltaMilliseconds": 0.0
+    },
+    {
+      "Configuration": "Eager WGC request from an STA worker",
+      "PeakThreads": 8.0,
+      "PeakPrivateWorkingSet": 2248704.0,
+      "CpuDeltaMilliseconds": 0.0
+    }
+  ],
+  "PrivacyAudit": {
+    "PeImportedDlls": [
+      "advapi32.dll",
+      "api-ms-win-core-synch-l1-2-0.dll",
+      "api-ms-win-core-winrt-error-l1-1-0.dll",
+      "api-ms-win-core-winrt-l1-1-0.dll",
+      "api-ms-win-shcore-scaling-l1-1-1.dll",
+      "bcryptprimitives.dll",
+      "combase.dll",
+      "d2d1.dll",
+      "d3d11.dll",
+      "dcomp.dll",
+      "dwmapi.dll",
+      "dwrite.dll",
+      "gdi32.dll",
+      "kernel32.dll",
+      "ntdll.dll",
+      "ole32.dll",
+      "oleaut32.dll",
+      "shell32.dll",
+      "user32.dll",
+      "wtsapi32.dll"
+    ],
+    "NetworkingDllsFound": [],
+    "RuntimeCargoPackages": [
+      "adler2",
+      "bitflags",
+      "cfg-if",
+      "crc32fast",
+      "crossbeam-channel",
+      "crossbeam-utils",
+      "deranged",
+      "equivalent",
+      "fdeflate",
+      "flate2",
+      "hashbrown",
+      "indexmap",
+      "itoa",
+      "jpeg-encoder",
+      "lazy_static",
+      "memchr",
+      "miniz_oxide",
+      "num-conv",
+      "once_cell",
+      "pin-project-lite",
+      "pinlet-app",
+      "pinlet-core",
+      "pinlet-platform",
+      "pinlet-platform-windows",
+      "pinlet-ui",
+      "png",
+      "powerfmt",
+      "proc-macro2",
+      "quote",
+      "serde",
+      "serde_core",
+      "serde_derive",
+      "serde_json",
+      "serde_spanned",
+      "sharded-slab",
+      "simd-adler32",
+      "symlink",
+      "syn",
+      "thiserror",
+      "thiserror-impl",
+      "thread_local",
+      "time",
+      "time-core",
+      "toml",
+      "toml_datetime",
+      "toml_edit",
+      "toml_write",
+      "tracing",
+      "tracing-appender",
+      "tracing-attributes",
+      "tracing-core",
+      "tracing-subscriber",
+      "unicode-ident",
+      "windows",
+      "windows-collections",
+      "windows-core",
+      "windows-future",
+      "windows-implement",
+      "windows-interface",
+      "windows-link",
+      "windows-numerics",
+      "windows-result",
+      "windows-strings",
+      "windows-threading",
+      "winnow",
+      "zmij"
+    ],
+    "NetworkingCratesFound": [],
+    "WindowsProjectionVersion": "0.62.2",
+    "RemovedFeatures": [
+      "tracing-subscriber/env-filter",
+      "windows/Win32_UI_Shell_Common"
+    ],
+    "RuntimeDynamicLookup": "DPI functions from user32.dll"
+  },
+  "NativeValidation": {
+    "DesktopDuplication": "Native shared worker rendered three correct live crops on the same display.",
+    "WindowCapture": "WGC calibration returned zero changed RGB samples out of 3456.",
+    "RestoreRegression": "First selection requested access. Matching windows rebound at boot with and without a splash.",
+    "SingleDisplaySelectionMilliseconds": [
+      {
+        "SelectionStartup": 212,
+        "DeviceAcquisition": 171
+      },
+      {
+        "SelectionStartup": 215,
+        "DeviceAcquisition": 171
+      }
+    ]
+  },
+  "DeferredValidation": [
+    "Windows 10 VM and mixed-DPI external displays",
+    "Eight-hour live capture and handle stability soak",
+    "Dual-display hotkey-to-overlay latency and release-to-widget timing",
+    "ETW splash frame pacing and exact idle wakeup tracing"
+  ]
+}

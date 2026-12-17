@@ -1,0 +1,102 @@
+name: CI
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  workspace:
+    name: Workspace (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Set up Rust
+        run: rustup toolchain install stable --profile minimal --component rustfmt --component clippy
+      - name: Test Linux workspace
+        if: runner.os == 'Linux'
+        run: cargo test --locked --workspace
+      - name: Check source length
+        if: runner.os != 'Windows'
+        run: sh scripts/check-file-size.sh
+      - name: Install cargo-deny
+        if: runner.os == 'Windows'
+        run: cargo install --locked cargo-deny --version 0.22.2
+      - name: Check Windows workspace
+        if: runner.os == 'Windows'
+        run: cargo xtask check
+
+  no-net-imports:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Build both release variants
+        run: |
+          cargo build --locked --release --target x86_64-pc-windows-msvc -p pinlet-app
+          cargo build --locked --release --target x86_64-pc-windows-msvc -p pinlet-app --no-default-features --target-dir target/v1
+      - name: Check imports and report executable sizes
+        run: ./scripts/check-web-build.ps1
+      - name: Check source lengths and report the longest files
+        run: ./scripts/check-file-size.ps1 -Report
+
+  source-size:
+    name: Source file size
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: sh scripts/check-file-size.sh --report
+
+  audit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - run: cargo install --locked cargo-audit --version 0.23.0
+      - run: cargo audit
+
+  core-purity:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Check core only uses portable dependencies
+        shell: bash
+        run: |
+          cargo tree --locked -p pinlet-core --edges normal --target all --prefix none > "$RUNNER_TEMP/pinlet-core-tree"
+          if grep -E '^(windows($|[- ]))|^(winapi|webview2-com)[^ ]* v' "$RUNNER_TEMP/pinlet-core-tree"; then
+            exit 1
+          fi
+          if grep -REn '(^|[^[:alnum:]_])(windows|windows_core|windows_sys|winapi|webview2_com[_[:alnum:]]*)[[:space:]]*::' crates/pinlet-core/src; then
+            exit 1
+          fi
+
+  v1-regression:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - name: Run each v1 transition and verify it exists
+        shell: bash
+        run: |
+          tests=()
+          cargo test --locked -p pinlet-core --lib -- --list > "$RUNNER_TEMP/pinlet-v1-tests"
+          for row in {01..29}; do
+            grep -Eq "::t${row}_.+: test$" "$RUNNER_TEMP/pinlet-v1-tests"
+            tests+=("t${row}_")
+          done
+          cargo test --locked -p pinlet-core --lib -- "${tests[@]}"
+      - name: Build without default features
+        run: cargo build --locked -p pinlet-app --no-default-features

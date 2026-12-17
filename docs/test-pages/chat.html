@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Pinlet chat reference</title>
+<style>
+  body { color: #203440; background: #e9f3f4; font: 17px system-ui; margin: 24px; }
+  section { width: min(580px, 90vw); height: 240px; overflow: auto; background: white; padding: 10px; }
+  textarea { display: block; width: min(580px, 90vw); margin: 12px 0; font: inherit; }
+  :focus-visible { outline: 2px solid #087e86; }
+</style>
+<h1>Chat input fixture</h1>
+<section id="chat" aria-live="polite"></section>
+<label>Display name <input id="name" value="Test"></label>
+<label>Message <textarea id="message" placeholder="Chinese IME: 你好，世界"></textarea></label>
+<button id="send">Send</button>
+<button id="copy">Copy last echo</button>
+<output id="feedback"></output>
+<script>
+  const chat = document.querySelector("#chat");
+  const field = document.querySelector("#message");
+  const name = document.querySelector("#name");
+  const visit = crypto.randomUUID().slice(0, 8);
+  let sent = 0;
+  let composing = false;
+  function status() {
+    document.title = `Pinlet chat · load ${visit} · draft ${field.value.length} · sent ${sent} · IME ${composing ? "active" : "idle"} · field ${Math.round(field.offsetLeft + 20)},${Math.round(field.offsetTop + 12)} · focus ${document.activeElement?.id || "page"} · name ${name.value.length}`;
+  }
+  for (const input of [field, name]) {
+    input.addEventListener("input", status);
+    input.addEventListener("focus", status);
+    input.addEventListener("blur", () => queueMicrotask(status));
+    input.addEventListener("compositionstart", () => { composing = true; status(); });
+    input.addEventListener("compositionend", () => { composing = false; status(); });
+  }
+  status();
+  let echo = "Pinlet clipboard reference";
+  function add(text) {
+    const p = document.createElement("p");
+    p.textContent = text;
+    chat.append(p);
+    chat.scrollTop = chat.scrollHeight;
+  }
+  for (let i = 1; i <= 24; i++) add(`Reference message ${i}`);
+  document.querySelector("#send").onclick = () => {
+    add(`${name.value}: ${field.value}`);
+    echo = `Echo: ${field.value}`;
+    add(echo);
+    field.value = "";
+    sent++;
+    status();
+  };
+  document.querySelector("#copy").onclick = async () => {
+    const out = document.querySelector("#feedback");
+    try { await navigator.clipboard.writeText(echo); out.value = "Copied"; }
+    catch { out.value = "Clipboard unavailable"; }
+  };
+</script>
+</html>
