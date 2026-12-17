@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Pinlet login reference</title>
+<style>body { margin: 24px; background: #fff1db; color: #422615; font: 18px system-ui; }</style>
+<h1>Local login fixture</h1>
+<button id="login">Set demo cookies</button>
+<p>Persistent <output id="persistent"></output></p>
+<p>Session <output id="session"></output></p>
+<p>HttpOnly <output id="http"></output></p>
+<script>
+  const load = crypto.randomUUID().slice(0, 8);
+  async function status() {
+    const cookies = document.cookie.split("; ").map(entry => entry.split("=")[0]);
+    for (const kind of ["persistent", "session"]) {
+      document.getElementById(kind).value = cookies.includes(`pinlet_${kind}`) ? "Present" : "Missing";
+    }
+    const http = document.querySelector("#http");
+    http.value = await (await fetch("/login-status")).text();
+    const button = document.querySelector("#login").getBoundingClientRect();
+    const center = `${Math.round(button.x + button.width / 2)},${Math.round(button.y + button.height / 2)}`;
+    document.title = `Login fixture · persistent ${document.querySelector("#persistent").value} · session ${document.querySelector("#session").value} · HttpOnly ${http.value} · load ${load} · button ${center}`;
+  }
+  document.querySelector("#login").onclick = async () => {
+    document.cookie = "pinlet_persistent=demo; Max-Age=1209600; Path=/; SameSite=Lax";
+    document.cookie = "pinlet_session=demo; Path=/; SameSite=Lax";
+    await fetch("/http-only");
+    await status();
+  };
+  status();
+</script>
+</html>

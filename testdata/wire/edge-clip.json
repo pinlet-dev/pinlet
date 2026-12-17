@@ -1,0 +1,33 @@
+{
+  "v": 1,
+  "type": "clip.create",
+  "req_id": "1197a62e-0c2a-4e1f-80a6-6f567316df70",
+  "browser": "edge",
+  "ext_version": "2.0.0",
+  "page": {
+    "url": "http://127.0.0.1:8765/dashboard.html",
+    "title": "Pinlet dashboard reference",
+    "inner_w": 1170,
+    "inner_h": 705,
+    "client_w": 1170,
+    "dpr": 1,
+    "zoom": 1,
+    "scroll_x": 0,
+    "scroll_y": 0
+  },
+  "region": {
+    "x": 180,
+    "y": 170,
+    "w": 342,
+    "h": 244
+  },
+  "window": {
+    "left": 10,
+    "top": 10,
+    "width": 1200,
+    "height": 800,
+    "maximized": false
+  },
+  "cookie_policy": "non_http_only",
+  "cookies": []
+}

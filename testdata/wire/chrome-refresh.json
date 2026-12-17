@@ -1,0 +1,19 @@
+{
+  "v": 1,
+  "type": "clip.refresh_cookies",
+  "req_id": "5e69db8e-40e3-4354-9451-28e92806aa68",
+  "url": "http://127.0.0.1:8765/dashboard.html",
+  "cookie_policy": "non_http_only",
+  "cookies": [
+    {
+      "name": "pinlet_preference",
+      "value": "m11b-demo-teal",
+      "domain": "127.0.0.1",
+      "path": "/",
+      "secure": false,
+      "http_only": false,
+      "same_site": "lax",
+      "expires": null
+    }
+  ]
+}

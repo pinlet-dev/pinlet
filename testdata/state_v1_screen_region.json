@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "widgets": [
+    {
+      "id": 2,
+      "title": "Desktop clock",
+      "mode": { "kind": "screen_region", "rect": { "x": -620, "y": 195, "w": 300, "h": 120 } },
+      "frame": { "x": -630, "y": 185, "w": 450, "h": 180 },
+      "source_size": { "w": 300, "h": 120 },
+      "scale": 1.5,
+      "opacity": 0.55,
+      "always_on_top": true,
+      "interaction": "ClickThrough",
+      "lock_aspect": true,
+      "refresh": { "fps": 5 },
+      "visible": false,
+      "created_at_unix_ms": 1796608000000
+    }
+  ],
+  "snapshots": [2]
+}

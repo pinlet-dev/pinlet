@@ -1,0 +1,28 @@
+1 24 "app.manifest"
+101 ICON "../../assets/icons/app.ico"
+102 ICON "../../assets/icons/tray.ico"
+103 ICON "../../assets/icons/tray@2x.ico"
+
+1 VERSIONINFO
+FILEVERSION PINLET_FILE_VERSION
+PRODUCTVERSION PINLET_FILE_VERSION
+FILEFLAGSMASK 0x3fL
+FILEOS 0x40004L
+FILETYPE 0x1L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "040904B0"
+        BEGIN
+            VALUE "FileDescription", "Pinlet"
+            VALUE "FileVersion", PINLET_VERSION_TEXT
+            VALUE "OriginalFilename", "pinlet.exe"
+            VALUE "ProductName", "Pinlet"
+            VALUE "ProductVersion", PINLET_VERSION_TEXT
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0409, 1200
+    END
+END

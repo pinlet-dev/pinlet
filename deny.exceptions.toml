@@ -1,0 +1,4 @@
+[[exceptions]]
+name = "jpeg-encoder"
+version = "=0.6.1"
+allow = ["IJG"]

@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "widgets": [
+    {
+      "id": 30,
+      "title": "Dashboard",
+      "mode": {
+        "kind": "window",
+        "crop": { "x": 12, "y": 25, "w": 400, "h": 225 },
+        "title_hint": "Dashboard",
+        "fallback_region": { "x": -830, "y": -40, "w": 400, "h": 225 }
+      },
+      "frame": { "x": 25, "y": 50, "w": 400, "h": 225 },
+      "source_size": { "w": 400, "h": 225 },
+      "scale": 1.0,
+      "opacity": 0.9,
+      "always_on_top": true,
+      "interaction": "Normal",
+      "lock_aspect": true,
+      "refresh": "manual",
+      "visible": true,
+      "created_at_unix_ms": 1796608000000
+    },
+    {
+      "id": 7,
+      "title": "Reference",
+      "mode": { "kind": "snapshot" },
+      "frame": { "x": 80, "y": 180, "w": 320, "h": 200 },
+      "source_size": { "w": 320, "h": 200 },
+      "scale": 1.0,
+      "opacity": 1.0,
+      "always_on_top": false,
+      "interaction": "Locked",
+      "lock_aspect": false,
+      "refresh": { "fps": 10 },
+      "visible": true,
+      "created_at_unix_ms": 1796608010000
+    }
+  ],
+  "snapshots": [7, 30]
+}

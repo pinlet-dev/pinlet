@@ -1,0 +1,75 @@
+[package]
+name = "pinlet-platform-windows"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+repository.workspace = true
+
+[features]
+default = ["web"]
+web = [
+    "dep:serde_json",
+    "dep:tracing",
+    "dep:webview2-com",
+    "windows/Win32_Security_Authorization",
+    "windows/Win32_Storage_FileSystem",
+    "windows/Win32_System_Diagnostics_ToolHelp",
+    "windows/Win32_System_IO",
+]
+
+[target.'cfg(windows)'.dependencies]
+crossbeam-channel.workspace = true
+pinlet-core.workspace = true
+pinlet-platform.workspace = true
+pinlet-ui.workspace = true
+serde_json = { workspace = true, optional = true }
+tracing = { workspace = true, optional = true }
+webview2-com = { version = "=0.39.1", optional = true }
+
+[target.'cfg(windows)'.dependencies.windows]
+workspace = true
+features = [
+    "Win32_Foundation",
+    "Win32_Globalization",
+    "Win32_Media_MediaFoundation",
+    "Win32_Security",
+    "Win32_Graphics_Gdi",
+    "Win32_Graphics_Dwm",
+    "Win32_Graphics_Direct3D",
+    "Win32_Graphics_Direct3D11",
+    "Win32_Graphics_Dxgi",
+    "Win32_Graphics_Dxgi_Common",
+    "Win32_Graphics_Direct2D",
+    "Win32_Graphics_Direct2D_Common",
+    "Win32_Graphics_DirectWrite",
+    "Win32_Graphics_DirectComposition",
+    "Win32_System_Com",
+    "Win32_System_DataExchange",
+    "Win32_System_LibraryLoader",
+    "Win32_System_Memory",
+    "Win32_System_Ole",
+    "Win32_System_ProcessStatus",
+    "Win32_System_Registry",
+    "Win32_System_SystemServices",
+    "Win32_System_Threading",
+    "Win32_System_Variant",
+    "Win32_System_WinRT",
+    "Win32_System_WinRT_Direct3D11",
+    "Win32_System_WinRT_Graphics_Capture",
+    "Win32_UI_Accessibility",
+    "Win32_UI_HiDpi",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_Shell",
+    "Win32_UI_WindowsAndMessaging",
+    "Graphics_Capture",
+    "Graphics_DirectX",
+    "Graphics_DirectX_Direct3D11",
+    "Graphics_Imaging",
+    "Media_Ocr",
+    "Foundation",
+    "Foundation_Collections",
+]
+
+[lints.cargo]
+# The backend sets its unsafe lints at the crate root.
+unused_dependencies = "allow"

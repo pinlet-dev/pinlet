@@ -1,0 +1,29 @@
+{
+  "v": 1,
+  "type": "clip.refresh_cookies",
+  "req_id": "0329a547-304a-4c72-8cc6-265245c56113",
+  "url": "http://127.0.0.1:8765/dashboard.html",
+  "cookie_policy": "all",
+  "cookies": [
+    {
+      "name": "pinlet_preference",
+      "value": "m11b-demo-teal",
+      "domain": "127.0.0.1",
+      "path": "/",
+      "secure": false,
+      "http_only": false,
+      "same_site": "lax",
+      "expires": null
+    },
+    {
+      "name": "pinlet_http_only",
+      "value": "m11b-demo-session",
+      "domain": "127.0.0.1",
+      "path": "/",
+      "secure": false,
+      "http_only": true,
+      "same_site": "lax",
+      "expires": null
+    }
+  ]
+}

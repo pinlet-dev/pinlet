@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<title>Pinlet breakpoint reference</title>
+<style>
+  body { margin: 0; background: #13293d; color: white; font: 20px system-ui; min-height: 200vh; }
+  main { padding: 24px; background: #244a62; }
+  #layout::before { content: "mobile"; }
+  @media (min-width: 768px) { #layout::before { content: "tablet"; } main { background: #235247; } }
+  @media (min-width: 1200px) { #layout::before { content: "desktop"; } main { background: #41356a; } }
+  .ruler { height: 50px; background: repeating-linear-gradient(90deg, #ffc24b 0 1px, transparent 1px 100px); }
+</style>
+<main>
+  <p>Layout <strong id="layout"></strong></p>
+  <output id="metrics"></output>
+</main>
+<div class="ruler"></div>
+<script>
+  let resizes = 0;
+  let narrowest = innerWidth;
+  let widest = innerWidth;
+  const refresh = () => {
+    const value = [innerWidth, innerHeight, devicePixelRatio, resizes, document.documentElement.clientWidth];
+    const summary = `Viewport ${value[0]} × ${value[1]} · DPR ${value[2].toFixed(3)} · resizes ${resizes} · client ${value[4]} · width ${narrowest}–${widest}`;
+    document.querySelector("#metrics").textContent = summary;
+    if (document.title !== summary) {
+      document.title = summary;
+      console.log(summary);
+    }
+  };
+  addEventListener("resize", () => {
+    resizes++;
+    narrowest = Math.min(narrowest, innerWidth);
+    widest = Math.max(widest, innerWidth);
+    refresh();
+  });
+  refresh();
+  setInterval(refresh, 100);
+</script>
+</html>
